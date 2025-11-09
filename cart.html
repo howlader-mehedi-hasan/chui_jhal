@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — Bong Spice</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="index.html">Bong Spice</a></h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>আপনার কার্ট</h2>
+    <div id="cartItems"></div>
+
+    <div class="cart-summary">
+      <label>Coupon: <input id="couponCode" placeholder="Enter coupon"/></label>
+      <button id="applyCoupon" class="btn">Apply</button>
+      <p>Delivery: <span id="deliveryFee">0</span> BDT</p>
+      <p>Total: <strong id="cartTotal">0</strong> BDT</p>
+      <a href="checkout.html" id="checkoutBtn" class="btn">Proceed to Checkout</a>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <div>© Bong Spice</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

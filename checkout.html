@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout — Bong Spice</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="index.html">Bong Spice</a></h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Checkout</h2>
+    <form id="checkoutForm">
+      <label>Full name<input name="name" required/></label>
+      <label>Phone<input name="phone" required/></label>
+      <label>Address<textarea name="address" required></textarea></label>
+      <label>Payment Method
+        <select name="payment">
+          <option value="bkash">Bkash</option>
+          <option value="nagad">Nagad</option>
+          <option value="card">Card</option>
+          <option value="cod">Cash on Delivery</option>
+        </select>
+      </label>
+      <button class="btn" type="submit">Place Order</button>
+    </form>
+  </main>
+
+  <footer class="site-footer container">
+    <div>© Bong Spice</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

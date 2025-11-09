@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bong Spice — Chui-based Natural Products</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Modern font + page-specific styling for a stylish, feature-rich home -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style></style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <!-- upgraded navigation: search, categories, cart -->
+      <nav class="nav">
+        <div class="search-wrap" role="search" aria-label="Search products">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="margin-left:8px"><path d="M21 21l-4.35-4.35" stroke="#c5572f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="11" r="6" stroke="#c5572f" stroke-width="1.6"/></svg>
+          <input id="searchBox" placeholder="প্রোডাক্ট নাম বা ক্যাটাগরি খুঁজুন..." />
+        </div>
+
+        <div class="cat-menu" aria-hidden>
+          <button class="cat-chip" data-type="">All</button>
+          <button class="cat-chip" data-type="Raw">Raw</button>
+          <button class="cat-chip" data-type="Powder">Powder</button>
+          <button class="cat-chip" data-type="Paste">Paste</button>
+        </div>
+
+        <button class="cart-btn" id="openCartBtn" aria-haspopup="dialog">Cart (<span id="cartCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ...existing banner/story/features replaced with a more visual hero ... -->
+    <section class="banner container" aria-label="Hero">
+      <div class="hero-text">
+        <h2>প্রাকৃতিক, হারবাল, এবং খাঁটি — চুইঝাল ভিত্তিক পণ্য</h2>
+        <p>Raw Chui, Powder Chui, Paste Chui — স্বাস্থ্যসুরক্ষায় প্রকৃতির উপহার। খাঁটি উপাদান, স্বচ্ছ প্রক্রিয়া, এবং траস্টেড ব্র্যান্ডিং।</p>
+        <div class="quick-cta">
+          <a class="btn primary" href="#products">Shop Now</a>
+          <a class="btn" href="bulk-order.html">Bulk Order</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        Featured: Raw Chui
+      </div>
+    </section>
+
+    <!-- ...existing story and features... -->
+    <section class="container story">
+      <h3>Our Story</h3>
+      <p>আমরা Bong Spice — চিরাচরিত চুইঝালকে আধুনিকভাবে নিশ্চিত করে স্বাস্থ্যসম্মত পণ্য বানাই। আমাদের লক্ষ্য: খাঁটি উপাদান ও স্বচ্ছ প্রক্রিয়া।</p>
+      <div class="features grid" style="margin-top:12px">
+        <div class="card">Digestive Support</div>
+        <div class="card">Immunity Boost</div>
+        <div class="card">Antioxidant</div>
+        <div class="card">Natural Ingredients</div>
+      </div>
+    </section>
+
+    <!-- products with filter chips and improved UI -->
+    <section id="products" class="container products" aria-label="Products">
+      <h3>Popular / Best Sellers
+        <span class="small"> — Fast shipping & secure payments</span>
+      </h3>
+
+      <div id="filters" class="filters" aria-hidden>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="">All</button>
+          <button class="chip" data-filter="Raw">Raw</button>
+          <button class="chip" data-filter="Powder">Powder</button>
+          <button class="chip" data-filter="Paste">Paste</button>
+        </div>
+
+        <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
+          <select id="sortBy">
+            <option value="">সাজান</option>
+            <option value="price-asc">দামে (কম→বেশি)</option>
+            <option value="price-desc">দামে (বেশি→কম)</option>
+            <option value="rating">রেটিং</option>
+          </select>
+          <button class="chip" id="showFiltersToggle">Filters</button>
+        </div>
+      </div>
+
+      <div id="productList" class="product-grid" aria-live="polite">
+        <!-- products injected by existing js/main.js; styled for a modern card look -->
+      </div>
+    </section>
+
+    <!-- newsletter with modal trigger -->
+    <section class="container newsletter" aria-label="Newsletter">
+      <h3>Newsletter</h3>
+      <p>নতুন অফার পেতে ই-মেইল দিন</p>
+      <div style="display:flex;gap:8px;max-width:420px">
+        <input id="newsletterEmail" placeholder="আপনার ইমেইল" />
+        <button id="subscribeBtn" class="btn primary">Subscribe</button>
+      </div>
+    </section>
+
+    <!-- ...existing blog preview... -->
+    <section class="container blog-preview">
+      <h3>From Our Blog</h3>
+      <article>
+        <h4><a href="blog.html">চুইঝালের উপকারিতা ও রেসিপি</a></h4>
+        <p>চুইঝাল ব্যবহার করে স্বাস্থ্যকর রেসিপি ও ব্যবহারিক টিপস।</p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>© Bong Spice</div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="bulk-order.html">Bulk Order</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- cart modal (quick preview) -->
+  <div id="cartModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="modal-card">
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <h3 id="cartTitle">Your Cart</h3>
+        <button id="closeCartBtn" class="chip">Close</button>
+      </div>
+      <div class="cart-list" id="cartList">
+        <!-- items will be injected by small UI script + existing cart data -->
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div class="small">Delivery & taxes calculated at checkout</div>
+        <div style="display:flex;gap:8px">
+          <a href="cart.html" class="btn">View Cart</a>
+          <a href="checkout.html" class="btn primary">Checkout</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Lightweight UI interactions: cart preview modal, chips, newsletter, search integration
+    (function(){
+      const cartModal = document.getElementById('cartModal');
+      const openCartBtn = document.getElementById('openCartBtn');
+      const closeCartBtn = document.getElementById('closeCartBtn');
+      const cartList = document.getElementById('cartList');
+      const cartCountEl = document.getElementById('cartCount');
+      const chips = Array.from(document.querySelectorAll('.chip'));
+      const catChips = Array.from(document.querySelectorAll('.cat-chip'));
+      const searchBox = document.getElementById('searchBox');
+
+      function getCart(){ try { return JSON.parse(localStorage.getItem('cart')||'[]'); } catch(e){ return []; } }
+      function updateCartUI(){
+        const cart = getCart();
+        cartCountEl.textContent = cart.reduce((s,i)=>s+i.qty,0) || 0;
+        cartList.innerHTML = cart.length ? cart.map(it=>`
+          <div class="cart-item">
+            <img src="${it.image||'https://via.placeholder.com/80'}" alt="${it.name}" />
+            <div style="flex:1">
+              <div style="font-weight:700">${it.name}</div>
+              <div class="small">Qty: ${it.qty} • ${it.price} BDT</div>
+            </div>
+          </div>`).join('') : '<p class="small">Your cart is empty.</p>';
+      }
+
+      openCartBtn?.addEventListener('click', ()=>{ updateCartUI(); cartModal.classList.add('open'); });
+      closeCartBtn?.addEventListener('click', ()=>cartModal.classList.remove('open'));
+      cartModal.addEventListener('click', e=>{ if(e.target===cartModal) cartModal.classList.remove('open'); });
+
+      // filter chips behavior: toggle active and dispatch existing filter select if present
+      chips.forEach(ch=>{
+        ch.addEventListener('click', ()=>{
+          document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+          ch.classList.add('active');
+          const val = ch.dataset.filter || '';
+          const sel = document.getElementById('typeFilter');
+          if(sel) sel.value = val;
+          // if js/main.js listens to change on typeFilter it will work; trigger event
+          sel?.dispatchEvent(new Event('change'));
+        });
+      });
+
+      catChips.forEach(c=>{
+        c.addEventListener('click', ()=>{
+          catChips.forEach(x=>x.classList.remove('active'));
+          c.classList.add('active');
+          const type = c.dataset.type || '';
+          // sync with filter chips
+          const targetChip = Array.from(document.querySelectorAll('.chip')).find(ch=>ch.dataset.filter===type);
+          if(targetChip){ document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active')); targetChip.classList.add('active'); targetChip.click(); }
+        });
+      });
+
+      // quick search: forward input to existing searchBox listener from js/main.js (debounced there)
+      searchBox?.addEventListener('keydown', (e)=>{ if(e.key==='Enter'){ searchBox.dispatchEvent(new Event('input')); } });
+
+      // newsletter button simple UX
+      document.getElementById('subscribeBtn')?.addEventListener('click', ()=>{
+        const em = document.getElementById('newsletterEmail').value.trim();
+        if(!em) return alert('Enter email');
+        alert('Subscribed: '+em);
+        document.getElementById('newsletterEmail').value='';
+      });
+
+      // initial update
+      updateCartUI();
+    })();
+  </script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bulk Order — Bong Spice</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h2>Bulk Order / Export Inquiry</h2>
+    <form id="bulkForm">
+      <input name="company" placeholder="Company / Restaurant" required/>
+      <input name="email" placeholder="Contact Email" required/>
+      <textarea name="details" placeholder="Order details / qty" required></textarea>
+      <button class="btn" type="submit">Send Inquiry</button>
+    </form>
+  </main>
+
+  <script>
+    document.getElementById('bulkForm')?.addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Bulk inquiry received. We will contact you.');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

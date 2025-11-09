@@ -1,0 +1,54 @@
+[
+  {
+    "id": "c001",
+    "name": "Raw Chui (200g)",
+    "type": "Raw",
+    "price": 250,
+    "image": "https://via.placeholder.com/300x240?text=Raw+Chui",
+    "short": "তাজা চুইঝাল, পুষ্টি সমৃদ্ধ",
+    "ingredients": "শুধু চুইঝাল",
+    "uses": "পাক, ডাইজেস্টিভ সহায়ক",
+    "benefits": ["Digestive", "Immunity Boost"],
+    "rating": 4.6,
+    "popular": true
+  },
+  {
+    "id": "c002",
+    "name": "Powder Chui (100g)",
+    "type": "Powder",
+    "price": 180,
+    "image": "https://via.placeholder.com/300x240?text=Powder+Chui",
+    "short": "সহজ ব্যবহারের পাউডার ফরম",
+    "ingredients": "চুইঝাল পাউডার",
+    "uses": "চা/রেসিপি",
+    "benefits": ["Antioxidant", "Digestive"],
+    "rating": 4.4,
+    "popular": true
+  },
+  {
+    "id": "c003",
+    "name": "Paste Chui (150g)",
+    "type": "Paste",
+    "price": 220,
+    "image": "https://via.placeholder.com/300x240?text=Paste+Chui",
+    "short": "প্রস্তুত পেস্ট, ঘরে ব্যবহার সহজ",
+    "ingredients": "চুইঝাল পেস্ট",
+    "uses": "রেসিপি, পেস্ট",
+    "benefits": ["Immunity Boost"],
+    "rating": 4.5,
+    "popular": false
+  },
+  {
+    "id": "c004",
+    "name": "Chui Honey Mix (100g)",
+    "type": "Powder",
+    "price": 300,
+    "image": "https://via.placeholder.com/300x240?text=Chui+Honey+Mix",
+    "short": "চুই+মধুর মিশ্রণ",
+    "ingredients": "চুইঝাল, মধু",
+    "uses": "সুইটener, স্বাস্থ্যবর্ধক",
+    "benefits": ["Immunity Boost", "Energy"],
+    "rating": 4.7,
+    "popular": true
+  }
+]
